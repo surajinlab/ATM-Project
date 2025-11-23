@@ -1,0 +1,156 @@
+@charset "UTF-8";
+
+/* Modern, moderate-length colorful Change PIN page */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #00c6ff, #ff7ce0, #8a2be2);
+  background-size: 300% 300%;
+  animation: bgmove 6s infinite alternate ease-in-out;
+}
+/* Modern, moderate-length colorful Change PIN page */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #3ccdf5, #faa2e5, #bb80f1);  
+}
+
+
+@keyframes bgmove {
+  0% { background-position: left; }
+  100% { background-position: right; }
+}
+
+.container {
+  width: 400px;
+  text-align: center;
+  color: #fff;
+}
+
+h1 {
+  font-size: 38px;
+  margin-bottom: 34px;
+}
+
+h2 {
+  font-weight: bold;
+  font-size: 24px;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: linear-gradient(155deg, #a1e3f5, #f0c8e6, #c1a2df);  
+  padding: 30px;
+  border-radius: 20px;
+  width: 400px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.527);
+  text-align: left;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+label {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  background: #fff;
+  color: #333;
+  transition: box-shadow 0.3s;
+}
+
+input:focus {
+  box-shadow: 0 0 8px #fff;
+}
+
+/* Horizontal row for new/re-type PIN */
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.half {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Buttons */
+.btns {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+button {
+  width: 48%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button.submit {
+  background: linear-gradient(90deg, #00ffbf, #00bfff);
+  color: #fff;
+}
+
+button.submit:hover {
+  background: linear-gradient(90deg, #00bfff, #00ffbf);
+}
+
+button.cancel {
+  background: linear-gradient(130deg, rgb(247, 138, 138), rgb(248, 218, 133));
+  color: #333;
+}
+
+button.cancel:hover {
+  background: linear-gradient(190deg, rgb(248, 109, 109), rgb(250, 210, 99));
+}
+
+
+.note {
+  font-size: 13px;
+  text-align: center;
+  margin-top: 15px;
+  color: #fff;
+  opacity: 0.9;
+}

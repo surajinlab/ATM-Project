@@ -1,0 +1,116 @@
+@charset "UTF-8";
+
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Body styling with calm gradient */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #00bcd4, #4caf50, #ffeb3b);
+  background-size: 200% 200%;
+  animation: gradientMove 8s ease infinite;
+}
+
+/* Smooth animated background gradient */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ATM container box */
+.atm-container {
+  background: linear-gradient(130deg, rgb(245, 245, 155), rgb(245, 174, 128));
+  padding: 40px;
+  width: 360px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.466);
+  text-align: center;
+}
+
+/* Titles */
+.bank-name {
+  font-size: 1.8rem;
+  color: #ffffff;
+  margin-bottom: 30px;
+  text-align: center;
+  font-size: 40px;
+}
+
+.atm-title {
+  font-size: 1.3rem;
+  color: #00695c;;
+  margin-bottom: 25px;
+}
+
+/* Card info */
+.card-info {
+  margin-bottom: 20px;
+  color: #555;
+  font-size: 1rem;
+}
+
+label {
+  font-weight: bold;
+}
+
+.card-info span {
+  color: #00796b;
+  font-weight: 600;
+}
+
+/* Form styling */
+.withdraw-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.withdraw-form input {
+  padding: 12px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.withdraw-form input:focus {
+  outline: none;
+  border-color: #4caf50;
+  box-shadow: 0 0 8px rgba(76, 175, 80, 0.5);
+}
+
+/* Button styling */
+.withdraw-form button {
+  padding: 12px;
+  background: linear-gradient(135deg, #4caf50, #00bcd4);
+  border: none;
+  color: white;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.withdraw-form button:hover {
+  background: linear-gradient(135deg, #00bcd4, #4caf50);
+  transform: scale(1.05);
+}
+
+/* Subtle breathing effect for container */
+.atm-container {
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}

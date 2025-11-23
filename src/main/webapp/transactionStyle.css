@@ -1,0 +1,70 @@
+@charset "UTF-8";
+
+/* atmSuccess.css */
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ecbefa, #b9faf5);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: linear-gradient(135deg, #fcef79, #8ee7cd);
+  padding: 40px 50px;
+  border-radius: 19px;
+  box-shadow: 0 0 18px rgba(0, 0, 0, 0.322);
+  text-align: center;
+  width: 300px;
+}
+
+h1 {
+  font-size: 32px;
+  color: #ffffff;
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+  font-weight: bold;
+  text-shadow: 0 0 5px black;
+}
+
+.success-box {
+  background: rgba(255, 255, 255, 0);
+  
+  padding: 25px 20px;
+}
+
+.icon {
+  font-size: 60px;
+  color: #2ecc71;
+  background: #eafaf1;
+  border-radius: 50%;
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h2 {
+  font-size: 20px;
+  color: #1e8449;
+  margin: 10px 0;
+}
+
+p {
+  font-size: 14px;
+  color: #444;
+  margin: 5px 0;
+  font-weight: bold;
+}
+
+.amount {
+  font-size: 18px;
+  font-weight: 600;
+  color: #145a32;
+  margin-top: 10px;
+}

@@ -1,0 +1,106 @@
+@charset "UTF-8";
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body { height: 100%; font-weight: bold; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: linear-gradient(180deg, #f0fff4 0%, #e8fff1 60%); color: #10311f; }
+
+.wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px;
+  gap: 18px;
+  flex-direction: column;
+}
+
+/* Card */
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.85));
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(16,49,31,0.08);
+  text-align: center;
+  border: 1px solid rgba(16,49,31,0.06);
+}
+
+/* Icon area */
+.icon-wrap {
+  display: inline-flex;
+  width: 110px;
+  height: 110px;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 12px;
+  border-radius: 999px;
+  background: radial-gradient(circle at 30% 30%, #dff7e6 0%, #bff0c7 50%, #9fe9a8 100%);
+  box-shadow: 0 6px 18px rgba(16,49,31,0.06), inset 0 -6px 10px rgba(0,0,0,0.03);
+}
+
+/* SVG checkmark styles and animation */
+.check { width: 62px; height: 62px; display:block; }
+.check-circle { stroke: #2aa04a; stroke-width:2; stroke-dasharray: 160; stroke-dashoffset: 160; animation: dashCircle .9s ease-out forwards; opacity: .95; }
+.check-mark { stroke: #056927; stroke-width:4; stroke-linejoin: round; stroke-dasharray: 48; stroke-dashoffset: 48; animation: dashCheck .6s ease-out .8s forwards; }
+
+@keyframes dashCircle {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes dashCheck {
+  to { stroke-dashoffset: 0; }
+}
+
+/* Headings and text */
+h1 { font-size: 1.4rem; margin-bottom: 6px; letter-spacing: -0.2px; }
+.subtitle { color: #345a43; font-size: 0.98rem; margin-bottom: 14px; }
+
+/* Info list */
+.info-list {
+  list-style: none;
+  margin: 10px 0 18px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, rgba(10,60,30,0.03), rgba(10,60,30,0.02));
+  border: 1px dashed rgba(10,60,30,0.04);
+  text-align: left;
+  color: #1f3b2d;
+  font-size: 0.95rem;
+}
+.info-list li { padding: 6px 0; }
+
+/* Buttons */
+.actions { display:flex; gap:10px; justify-content:center; margin-bottom:12px; }
+.btn {
+  padding: 10px 14px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  min-width: 120px;
+  display:inline-flex; align-items:center; justify-content:center;
+  border: none;
+}
+.btn.primary {
+  background: linear-gradient(90deg,#2fb25b,#0ea048);
+  color: white;
+  box-shadow: 0 6px 18px rgba(14,160,72,0.16);
+}
+.btn.ghost {
+  background: transparent;
+  color: #0e6a3a;
+  border: 1px solid rgba(14,106,58,0.12);
+  backdrop-filter: blur(4px);
+}
+
+/* small note */
+.small { font-size: 0.82rem; color: #3e6b55; margin-top: 6px; }
+
+/* footer */
+.footer { margin-top: 14px; text-align:center; color:#2d5b43; opacity:0.9; font-size:0.85rem; }
+
+/* Responsive tweaks */
+@media (max-width:420px) {
+  .card { padding: 20px; border-radius: 14px; }
+  .icon-wrap { width: 92px; height: 92px; }
+  .btn { min-width: 100px; padding: 9px 12px; font-size: 0.9rem; }
+}

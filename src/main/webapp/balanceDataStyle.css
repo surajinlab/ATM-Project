@@ -1,0 +1,144 @@
+@charset "UTF-8";
+
+/* --- General Styling --- */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #78fae2, #d298f8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #222;
+}
+
+/* --- Main Container --- */
+.atm-container {
+  background: #ffffffcc;
+  backdrop-filter: blur(8px);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  width: 350px;
+  transition: 0.3s ease;
+}
+
+.atm-container:hover {
+  transform: translateY(-3px);
+}
+
+/* --- Header --- */
+.bank-name {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #005bbb;
+  margin-bottom: 5px;
+}
+
+.page-title {
+  color: #666;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+/* --- Balance Box --- */
+.balance-box {
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.account-info {
+  font-size: 0.9rem;
+  margin: 4px 0;
+}
+
+.account-info span {
+  font-weight: 600;
+}
+
+/* --- Balance Section --- */
+.balance-section {
+  background: #ffffffcc;
+  border-radius: 12px;
+  margin-top: 15px;
+  padding: 10px 0;
+}
+
+.balance-section h3 {
+  font-size: 1rem;
+  color: #444;
+}
+
+.amount {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #00796b;
+  margin: 8px 0;
+}
+
+.available {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* --- Last Transaction --- */
+.transaction {
+  background: #f0f9ff;
+  border-radius: 12px;
+  margin-top: 15px;
+  padding: 10px 0;
+}
+
+.transaction h4 {
+  font-size: 0.95rem;
+  color: #0066cc;
+  margin-bottom: 15px;
+}
+
+.transaction p {
+  margin: 3px 0;
+  font-size: 0.9rem;
+}
+
+/* --- Buttons --- */
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.btn {
+  flex: 1;
+  margin: 5px;
+  padding: 8px 0;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.primary {
+  background: linear-gradient(90deg, #36d1dc, #5b86e5);
+  color: #fff;
+}
+
+.secondary {
+  background: linear-gradient(90deg, #ff9a9e, #fad0c4);
+  color: #222;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* --- Footer --- */
+footer {
+  margin-top: 15px;
+  font-size: 0.85rem;
+  color: #333;
+}
+

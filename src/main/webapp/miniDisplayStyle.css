@@ -1,0 +1,133 @@
+@charset "UTF-8";
+
+/* General Page Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #c8f3fd, #fccbdb, #cbfcd5);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+/* Container Box */
+.atm-container {
+    background: rgba(255, 255, 255, 0);
+    width: 90%;
+    margin:10px;
+    max-width: 600px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0);
+    text-align: center;
+    padding: 10px;
+    transition: transform 0.3s ease;
+}
+.atm-container:hover {
+    transform: scale(1.02);
+}
+
+/* Headers */
+h1 {
+    color: #0078ff;
+    margin-bottom: 15px;
+    font-size: 37px;
+}
+
+h2 {
+    color: #333;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+/* Account Info Card */
+.info-card {
+    background: linear-gradient(120deg, #d2f0fca1, #eddffa94);
+    padding: 15px;
+    border-radius: 12px;
+    color: #003366;
+    text-align: left;
+    font-size: 16px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.24);
+    margin-bottom: 20px;
+}
+
+/* Table Card */
+.statement-card {
+    background: linear-gradient(120deg, #fdfbfb, #ebedee);
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.384);
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+}
+
+th {
+    background: linear-gradient(90deg, #0078ff, #00c3ff);
+    color: white;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+tr:nth-child(even) {
+    background-color: #d7f3e6;
+}
+
+tr:nth-child(odd) {
+    background-color: #d6f0fc;
+}
+
+tr:hover {
+    background-color: #ffe8d3;
+}
+
+/* Transaction Amount Colors */
+.debit {
+    color: #ff3b3b;
+    font-weight: 600;
+}
+
+.credit {
+    color: #16a34a;
+    font-weight: 600;
+}
+
+/* Note Text */
+.note {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #474747;
+    background: #f1f7ff17;
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    table {
+        font-size: 14px;
+    }
+    th, td {
+        padding: 10px;
+    }
+    .info-card {
+        font-size: 14px;
+    }
+}

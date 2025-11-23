@@ -1,0 +1,94 @@
+@charset "UTF-8";
+
+/* Background with red → orange → yellow gradient */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, red, orange, yellow);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;   /* Stack elements vertically */
+  align-items: center;      /* Center horizontally */
+  justify-content: center;  /* Center vertically */
+  text-align: center;
+}
+
+/* Heading on top */
+h1 {
+  color: white;
+  margin-bottom: 50px;
+  font-size:60px;
+  text-align: center;
+  text-shadow: 0px 0px 6px #525252;
+}
+
+/* Container below heading */
+.container {
+  background: linear-gradient(135deg, greenyellow, violet);
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  width: 400px;
+  margin-bottom: 100px;
+}
+
+/* Sub-heading */
+h3 {
+  font-weight: bold;
+  color: orangered;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+/* Label */
+label {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* Input field */
+input[type="password"] {
+  padding: 10px;
+  width: 80%;
+  border: 2px solid orange;
+  border-radius: 10px;
+  outline: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+input[type="password"]:focus {
+  border-color: red;
+  box-shadow: 0px 0px 8px orange;
+}
+
+/* Buttons */
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button[type="reset"] {
+  background: orange;
+  color: white;
+}
+
+button[type="submit"] {
+  background: red;
+  color: white;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.3);
+}

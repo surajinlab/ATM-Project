@@ -1,0 +1,81 @@
+@charset "UTF-8";
+
+/* Page background */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  margin: 0;
+  padding: 5px 30px 20px 30px;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+  font-size: 60px;
+}
+
+h2 {
+  text-align: center;
+  color: rgb(255, 249, 166);
+  margin-bottom: 30px;
+  font-size: 35px;
+}
+
+/* Table container */
+.table-container {
+  background: rgb(255, 255, 255);
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0px 0px 20px rgb(68, 68, 68);
+  overflow-x: auto; /* adds scroll if content is wide */
+  overflow-y: auto; /* adds vertical scroll if content is tall */
+  max-height: 460px; /* limits height to avoid overflow */
+}
+
+/* Table */
+table {
+  width: 100%;
+  border: 1px solid rgba(201, 201, 201, 0.39);
+  min-width: 1200px; /* ensures no squeezing */
+  border-collapse: collapse;
+}
+
+/* Table header */
+thead th {
+  background: #0072ff;
+  color: white;
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+  border: 1px solid rgba(180, 180, 180, 0.4);
+  white-space: nowrap; /* prevents wrapping */
+}
+
+/* Table rows */
+tbody td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  border: 1px solid rgba(180, 180, 180, 0.4);
+  font-size: 14px;
+  white-space: nowrap; /* prevents wrapping */
+}
+
+/* Alternate row color */
+tbody tr:nth-child(odd) {
+  background: rgb(250, 250, 250);
+}
+
+
+/* Alternate row color */
+tbody tr:nth-child(even) {
+  background: rgb(245, 245, 245);
+}
+
+
+/* Hover effect */
+tbody tr:hover {
+  background: rgb(210, 223, 247);
+  transition: 0.2s;
+}
